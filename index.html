@@ -1,8 +1,13 @@
 <!DOCTYPE html>
 <head>
     <title>My favourites movies to watch</title>
-
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300italic,700,700italic">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/milligram/1.4.1/milligram.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
     <script src="script.js"></script>
+    <link rel="stylesheet" href="styles.css">
 
 </head>
 <body>
@@ -13,19 +18,26 @@
     </header>
     <main>
         <div class="container">
-            <h3>Titles</h3>
-            <ul id="movieList">
-                <li><input type="checkbox">The Matrix, 1999, Kenau Reeves, Laurence Fishburne
-                <li><input type="checkbox">Indiana Jones, 1981, Harrison Ford, Sean Connery
-                <li><input type="checkbox">Casino Royale, 2006, Daniel Craig, Eva Green
-            </ul>
-            <button onclick="deleteSelectedMovies()">Delete selected </button>
+            <div class="row">
+                <div class="column">
 
-            <h3>Add movie</h3>
-            Title: <input type="text" id="title"><br>
-            Year: <input type="text" id="year"><br>
-            Actors: <input type="text" id="actors"><br>
-            <button onclick="addMovie()">Add movie</button>
+                    <h3><i class="fa-solid fa-film"></i> Titles</h3>
+                    <ul id="movieList">
+                        <li><input type="checkbox"> The Matrix, 1999, Kenau Reeves, Laurence Fishburne
+                        <li><input type="checkbox"> Indiana Jones, 1981, Harrison Ford, Sean Connery
+                        <li><input type="checkbox"> Casino Royale, 2006, Daniel Craig, Eva Green
+                    </ul>
+                    <button onclick="deleteSelectedMovies()"><i class="fa-solid fa-eraser"></i> Delete selected </button>
+                </div>
+
+                <div class="column">
+                    <h3><i class="fa-solid fa-plus"></i> Add movie</h3>
+                    Title: <input type="text" id="title"> <br>
+                    Year: <input type="text" id="year"> <br>
+                    Actors: <input type="text" id="actors"> <br>
+                    <button onclick="addMovie()"><i class="fa-solid fa-file-circle-plus"></i> Add movie</button>
+                </div>
+            </div>
         </div>
     </main>
     <footer>

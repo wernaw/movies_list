@@ -12,7 +12,7 @@ function addMovie() {
             }
 
             var li = document.createElement('li');
-            li.innerHTML = `<input type="checkbox">${title}, ${year}, ${actors}`;
+            li.innerHTML = `<input type="checkbox"> ${title}, ${year}, ${actors}`;
 
             document.getElementById("movieList").appendChild(li);
 
